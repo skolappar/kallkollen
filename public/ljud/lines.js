@@ -42,7 +42,7 @@ window.__ROST = {
  "Datumet är nytt, så det handlar om nu. Men datumet säger inget om det är sant.": "abaeea20ea",
  "”en kompis kompis har hört”": "294ff6e288",
  "En källa som är ”någon som hört” går inte att fråga. Riktiga besked kommer från skolan själv.": "e4243cfe2c",
- "Informationen kommer från en källa som inte går att kontrollera: någon som hört av någon. Skolan egna sidor eller en vuxen på skolan kan svara på om det stämmer.": "9f7ea95738",
+ "Informationen kommer från en källa som inte går att kontrollera: någon som hört av någon. Skolans egna sidor eller en vuxen på skolan kan svara på om det stämmer.": "kallkollen-skolans",
  "Du har vunnit en ny telefon!": "22f96f5494",
  "Klicka på länken och fyll i ditt namn och din adress för att få priset.": "c96617a1b5",
  "Namnet låter som ett företag, men det finns inget som visar att det är riktigt.": "18b7954ed5",

@@ -32,7 +32,7 @@ window.FALL = {
         ],
         ratt: 2,
         dom: 2,
-        forklaring: "Informationen kommer från en källa som inte går att kontrollera: någon som hört av någon. Skolan egna sidor eller en vuxen på skolan kan svara på om det stämmer."
+        forklaring: "Informationen kommer från en källa som inte går att kontrollera: någon som hört av någon. Skolans egna sidor eller en vuxen på skolan kan svara på om det stämmer."
       },
       {
         rubrik: "Du har vunnit en ny telefon!",
